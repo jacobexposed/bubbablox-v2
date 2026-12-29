@@ -10,7 +10,6 @@ interface IWebsiteConfiguration {
 	rccexe?: string;
     content?: string;
     websiteBotAuth: string;
-    webhook?: string;
 }
 
 const conf: Readonly<IWebsiteConfiguration> = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../../config.json')).toString())
@@ -22,7 +21,6 @@ assert(typeof conf.rccPort, 'number');
 assert(typeof conf.port, 'number');
 assert(typeof conf.websiteBotAuth, 'string');
 assert(typeof conf.thumbnailWebsocketPort, 'number');
-assert(typeof conf.webhook, 'string');
 if (typeof conf.rcc !== 'undefined') {
 	assert(typeof conf.rcc === 'string' && conf.rcc.length > 0, true);
 }
