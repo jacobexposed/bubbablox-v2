@@ -6,6 +6,5 @@
     "rccPort": 64989,
     "port": 3040,
     "websiteBotAuth": "TheBotAuthInTheAppSettingsConfigJson",
-    "thumbnailWebsocketPort": 3189,
-    "webhook": "YourWebhook"
+    "thumbnailWebsocketPort": 3189
 }
