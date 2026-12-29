@@ -25,7 +25,6 @@ public static class Configuration
     public static string AssetUrl { get; set; }   
 	public static string GSIPAddress { get; set; }
 	public static string Webhook { get; set; }
-	public static string SignupWebhook { get; set; }
 	public static string DiscordClientID { get; set; }
 	public static string DiscordClientSecret { get; set; }
 	public static string DiscordRedirect { get; set; }
