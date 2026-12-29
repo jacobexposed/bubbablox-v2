@@ -13,7 +13,6 @@
     "author": "",
     "license": "GPL-3.0",
     "dependencies": {
-        "@slack/webhook": "^7.0.5",
         "@types/uuid": "^8.3.4",
         "@types/ws": "^7.2.6",
         "axios": "^0.21.1",
