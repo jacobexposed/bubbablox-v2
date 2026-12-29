@@ -64,7 +64,6 @@ Roblox.Configuration.BaseUrl = configuration.GetSection("BaseUrl").Value;
 Roblox.Configuration.AssetUrl = configuration.GetSection("AssetUrl").Value;
 Roblox.Configuration.GSIPAddress = configuration.GetSection("GSIPAddress").Value;
 Roblox.Configuration.Webhook = configuration.GetSection("Webhook").Value;
-Roblox.Configuration.SignupWebhook = configuration.GetSection("SignupWebhook").Value;
 Roblox.Configuration.DiscordClientID = configuration.GetSection("DiscordClientID").Value;
 Roblox.Configuration.DiscordClientSecret = configuration.GetSection("DiscordClientSecret").Value;
 Roblox.Configuration.DiscordRedirect = configuration.GetSection("DiscordRedirect").Value;
