@@ -976,65 +976,7 @@ namespace Roblox.Website.Controllers
 					}
 				}
 
-				try
-				{
-					var webhook = Roblox.Configuration.SignupWebhook;
-					string genderText = gender.Value == 3 ? "Female" : "Male";
-					
-					var embed = new
-					{
-						title = "Signup",
-						description = $"A new user has signed up",
-						color = 0x00ff00,
-						thumbnail = new
-						{
-							url = DiscordAvatarURL
-						},
-						fields = new[]
-						{
-							new
-							{
-								name = "Username",
-								value = username,
-								inline = true
-							},
-							new
-							{
-								name = "Gender",
-								value = genderText,
-								inline = true
-							},
-							new
-							{
-								name = "Discord ID",
-								value = DiscordID,
-								inline = true
-							},
-							new
-							{
-								name = "Discord Name",
-								value = DiscordUsername,
-								inline = true
-							}
-						},
-						timestamp = DateTime.UtcNow.ToString("o")
-					};
-
-					var payload = new
-					{
-						embeds = new[] { embed }
-					};
-
-					using (var httpClient = new HttpClient())
-					{
-						var content = new StringContent(JsonConvert.SerializeObject(payload), Encoding.UTF8, "application/json");
-						await httpClient.PostAsync(webhook, content);
-					}
-				}
-				catch (Exception ex)
-				{
-					Writer.Info(LogGroup.SignUp, "Failed to send signup notif to webhook (is it configured?)", ex);
-				}
+				// External signup webhook reporting removed to prevent sharing registration data with third parties.
 
 				Response.Cookies.Delete("discord_id");
 				Response.Cookies.Delete("discord_profile");
